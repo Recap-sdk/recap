@@ -1,91 +1,93 @@
-xcuserdata/
-*.xcuserdatad
-**/xcuserdata/
-**/*.xcuserdatad
-
-## Build generated
-build/
-DerivedData/
-
-# Swift Package Manager
-.build/
-
-# CocoaPods
-Pods/
-*.xcworkspace
-
-# Carthage
-Carthage/Build/
-
-# Fastlane
-fastlane/report.xml
-fastlane/Preview.html
-fastlane/screenshots/**/*.png
-fastlane/test_output/ # Added trailing slash for clarity, it's a directory
-
-# Code Injection
-injected_code/
-
-# Mac OS X
-.DS_Store
-.AppleDouble
-.LSOverride
-._*
-.Spotlight-V100
-.Trashes
-
-.DocumentRevisions-V100
-.fseventsd
-.TemporaryItems
-.VolumeIcon.icns
-.com.apple.timemachine.donotpresent
-
-# Editor/IDE specific (good to add generally)
-.vscode/
-*.swp
-*~
 # Xcode
+#
+# gitignore contributors: remember to update Global/Xcode.gitignore, Objective-C.gitignore & Swift.gitignore
+
 ## User settings
 xcuserdata/
-*.xcuserdata
-**/xcuserdata/
-*.xcuserdatad
-**/*.xcuserdatad
+
+## Xcode 8 and earlier
+*.xcscmblueprint
+*.xccheckout
+
+
+## Xcode Patch
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
 
 ## Build generated
 build/
 DerivedData/
 
-# Mac OS X
-.DS_Store
-.AppleDouble
-.LSOverride
-._*
+## Various settings
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
 
-# Files that might appear in the root of a volume
-.DocumentRevisions-V100
-.fseventsd
-.Spotlight-V100
-.TemporaryItems
-.Trashes
-.VolumeIcon.icns
-.com.apple.timemachine.donotpresent
+## Other
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+## Playgrounds
+timeline.xctimeline
+playground.xcworkspace
 
 # Swift Package Manager
 .build/
+Package.pins
+Package.resolved
+.swiftpm/
 
 # CocoaPods
 Pods/
-*.xcworkspace
+Podfile.lock
 
 # Carthage
 Carthage/Build/
 
-# Fastlane
+# fastlane
 fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
 
 # Code Injection
-injected_code/
+iOSInjectionProject/
+
+# OS X
+*.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Configuration files with sensitive data
+SupabaseConfig.swift
+*Config.swift
+**/Config.swift
+**/*Config.swift
+**/*.xcuserstate
+**/GoogleService-Info.plist
+FOUNDATION_MODELS_EXECUTION_INSTRUCTIONS.md
+SECURITY_IMPLEMENTATION_PLAN.md
+cloudinary_docs.txt
